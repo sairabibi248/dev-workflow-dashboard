@@ -13,14 +13,6 @@ A workflow dashboard built using  HTML5 and CSS. Designed to help manage daily p
 * **CSS3:** Layout and styling (In Progress).
 * **Git & GitHub:** Version control managed via feature branches (`feature/Layout-blueprint`).
 
-## Structure
-
-dev-workflow-dashboard/
-│
-├── images/
-│   ├── favicon.png
-│   └── user-avatar.png
-│
-├── index.html
-├── style.css
-└── README.md
+## Calendar Widget Features
+* Added HTML layout for the calendar widget inside the dashboard card.
+* Utilized semantic elements (`<span>` tags) for days of the week, empty alignment slots, and dates (1 to 31) to prepare for CSS Grid application.
