@@ -9,10 +9,10 @@
     />
     <link rel="stylesheet" href="style.css" />
     <title>Workflow Dashboard</title>
-    <link rel="icon" href="./images/favicon.png" />
+    <link rel="icon" href="./images/favicon.png?v=1" />
   </head>
-  <body>
 
+  <body>
     <header class="header">
       <img
         class="header-img"
@@ -20,32 +20,29 @@
         alt="user avatar"
         width="20"
       />
-      <h2  class="header-profile-name">Saira Bibi</h2>
+      <h2 class="header-profile-name">Saira Bibi</h2>
     </header>
 
-
     <aside class="sidebar">
-              <h2 class="sidebar-nav-title">Workflow Dashboard</h2>
-     <nav class="sidebar-items-nav">
-    <ul class="sidebar-container">
-      <li class="sidebar-item"><a href="#calendar">Calendar</a></li>
-      <li class="sidebar-item"><a href="#tasks">Tasks</a></li>
-      <li class="sidebar-item"><a href="#notes">Quick Notes</a></li>
-      <li class="sidebar-item"><a href="#analytics">Analytics</a></li>
-      <li class="sidebar-item"><a href="#schedule">Schedule</a></li>
-      <li class="sidebar-item"><a href="#overview">Overview</a></li>
-      <li class="sidebar-item"><a href="#resources">Resources</a></li>
-    </ul>
-  </nav>
-</aside>
+      <h2 class="sidebar-nav-title">Workflow Dashboard</h2>
+      <nav class="sidebar-items-nav">
+        <ul class="sidebar-container">
+          <li class="sidebar-item"><a href="#calendar">Calendar</a></li>
+          <li class="sidebar-item"><a href="#To-Do List">To-Do List</a></li>
+          <li class="sidebar-item"><a href="#Reminder">Reminder</a></li>
+          <li class="sidebar-item"><a href="#analytics">Analytics</a></li>
+          <li class="sidebar-item"><a href="#Overview"> Overview</a></li>
+          <li class="sidebar-item"><a href="#Dev Tools">Dev Tools</a></li>
+        </ul>
+      </nav>
+    </aside>
 
-<main class="dashboard-main">
-    
-   <div class="widget-container">
-    <section class="widget-cards">
-        <h3 class="widget-title">August 2026</h3>
-        
-        <div class="calendar-card">
+    <main class="dashboard-main">
+      <div class="widget-container">
+        <section class="widget-card">
+          <h3 class="widget-title">August 2026</h3>
+
+          <div class="calendar-card">
             <span class="day-name">Mon</span>
             <span class="day-name">Tue</span>
             <span class="day-name">Wed</span>
@@ -53,13 +50,6 @@
             <span class="day-name">Fri</span>
             <span class="day-name">Sat</span>
             <span class="day-name">Sun</span>
-
-            <span class="empty"></span>
-            <span class="empty"></span>
-            <span class="empty"></span>
-            <span class="empty"></span>
-            <span class="empty"></span>
-            <span class="empty"></span>
 
             <span>1</span>
             <span>2</span>
@@ -92,59 +82,57 @@
             <span>29</span>
             <span>30</span>
             <span>31</span>
-        </div>
-    </section>
-</div>
-        </section>
-       
-              <section class="widget-card">
-    <h3 class="widget-title">To-Do List</h3>
-    <ul class="todo-list">
-        <li>Flexbox pricing table</li>
-        <li>Grid photo gallery</li>
-        <li>Dashboard grid areas</li>
-        <li>Git staging & tracked files</li>
-        <li>Branching & merging</li>
-        <li>Understanding .gitignore</li>
-        <li>Semantic class naming</li>
-        <li>Git/Git Hub</li>
-    </ul>
-
-</section>
-            
-       
-
-        <section class="widget-card">
-    <h3 class="widget-title">Reminders</h3>
-    <ul class="reminders-list">
-        <li>10:00 AM Standup meeting</li>
-        <li>Update notes</li>
-        <li>Push code to GitHub</li>
-    </ul>
-</section>
-        
-
-        <section class="widget-card">
-            <h3 class="widget-title">  Analytics</h3>
-            <img class="widget-content" src="./images/analytics.png">
+            <span class="active-date">25</span>
+          </div>
         </section>
 
         <section class="widget-card">
-            <h3 class="widget-title"> Next Week Overview</h3>
-             <ul class="widget-content">
-               <li>Responsive design, media queries and CSS variables</li>
-        <li>Make past layouts fit 375px mobile screen</li>
-        <li>Build a CSS-only hamburger navbar</li>
-        </ul>
+          <h3 class="widget-title">To-Do List</h3>
+          <ul class="todo-list">
+            <li>Flexbox pricing table</li>
+            <li>Grid photo gallery</li>
+            <li>Dashboard grid areas</li>
+            <li>Git staging & tracked files</li>
+            <li>Branching & merging</li>
+            <li>Understanding .gitignore</li>
+            <li>Semantic class naming</li>
+            <li>Git/Git Hub</li>
+          </ul>
         </section>
 
         <section class="widget-card">
-            <h3 class="widget-title"> Resources</h3>
-            <p class="widget-content">content</p>
+          <h3 class="widget-title">Reminders</h3>
+          <ul class="reminders-list">
+            <li>10:00 AM Standup meeting</li>
+            <li>Update notes</li>
+            <li>Push code to GitHub</li>
+          </ul>
         </section>
-        
-    </div>
-</main>
 
+        <section class="widget-card">
+          <h3 class="widget-title">Analytics</h3>
+          <img class="widget-content" src="./images/analytics.png" />
+        </section>
+
+        <section class="widget-card">
+          <h3 class="widget-title">Next Week Overview</h3>
+          <ul class="widget-content">
+            <li>Responsive design, media queries and CSS variables</li>
+            <li>Make past layouts fit 375px mobile screen</li>
+            <li>Build a CSS-only hamburger navbar</li>
+          </ul>
+        </section>
+
+        <section class="widget-card">
+          <h3 class="widget-title">Dev Tools</h3>
+          <ul class="widget-list">
+            <li>VS Code</li>
+            <li>Git/GitHub</li>
+            <li>GitHub Pages</li>
+            <li>Browser DevTools</li>
+          </ul>
+        </section>
+      </div>
+    </main>
   </body>
 </html>

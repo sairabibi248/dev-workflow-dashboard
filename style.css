@@ -1,0 +1,193 @@
+body {
+  display: grid;
+  grid-template-areas:
+    "sidebar header"
+    "sidebar main";
+  grid-template-columns: 230px 1fr;
+  grid-template-rows: 50px 1fr;
+  margin: 0;
+  max-height: 1400px;
+  overflow-x: hidden;
+  background-color: #0b0f17;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #11141d;
+  border-right: 1px solid #21262d;
+  padding: 20px 0 20px 20px;
+}
+
+.sidebar-nav-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f0f6fc;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.sidebar-container {
+  list-style: none;
+  padding: 5px;
+  margin: 5px;
+}
+
+.sidebar-item {
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  padding: 5px 6px 5px 6px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.sidebar-item:hover {
+  background-color: #1f293d;
+  border: 1px solid #388bfd;
+}
+
+.sidebar-item a {
+  text-decoration: none;
+  color: #8b949e;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.sidebar-item a:hover {
+  color: #58a6ff;
+  padding-left: 5px;
+}
+
+.header {
+  grid-area: header;
+  background-color: #11141d;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 40px;
+  gap: 12px;
+  color: #f0f6fc;
+  font-size: 16px;
+  border-bottom: 1px solid #21262d;
+}
+
+.header-img {
+  width: 24px;
+  border-radius: 50%;
+}
+
+.dashboard-main {
+  grid-area: main;
+  padding: 25px;
+  background-color: #0d1117;
+}
+
+.widget-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "calendar todo reminders"
+    "analytics next-week dev-tools";
+  gap: 20px;
+}
+
+.widget-container > section:nth-child(1) {
+  grid-area: calendar;
+}
+
+.widget-container > section:nth-child(2) {
+  grid-area: todo;
+}
+
+.widget-container > section:nth-child(3) {
+  grid-area: reminders;
+}
+
+.widget-container > section:nth-child(4) {
+  grid-area: analytics;
+}
+
+.widget-container > section:nth-child(5) {
+  grid-area: next-week;
+}
+
+.widget-container > section:nth-child(6) {
+  grid-area: dev-tools;
+}
+
+.widget-card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 18px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.widget-card:hover {
+  border-color: #58a6ff;
+  background-color: #1c2128;
+}
+
+.calendar-card {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 7px;
+  text-align: center;
+  margin-top: 14px;
+}
+
+.calendar-card span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  font-size: 14px;
+  color: #c9d1d9;
+}
+
+.calendar-card .day-name {
+  font-weight: bold;
+  color: #8b949e;
+  height: 20px;
+}
+
+.calendar-card .active-date {
+  background-color: #238636;
+  color: #ffffff;
+  border-radius: 50%;
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(35, 134, 54, 0.6);
+}
+
+.widget-title {
+  text-align: center;
+  color: #f0f6fc;
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.widget-card ul,
+.todo-list,
+.reminders-list,
+.widget-list {
+  padding-left: 50px;
+  color: #8b949e;
+  font-size: 14px;
+}
+
+.widget-card li {
+  margin-bottom: 8px;
+  transition: color 0.2s ease;
+}
+
+.widget-card li:hover {
+  color: #ecf0f4;
+}
+
+.widget-card img.widget-content {
+  width: 100%;
+  border-radius: 6px;
+}
