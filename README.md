@@ -16,3 +16,8 @@ A workflow dashboard built using  HTML5 and CSS. Designed to help manage daily p
 ## Calendar Widget Features
 * Added HTML layout for the calendar widget inside the dashboard card.
 * Utilized semantic elements (`<span>` tags) for days of the week, empty alignment slots, and dates (1 to 31) to prepare for CSS Grid application.
+
+# To-Do List Widget
+- Added a widget card container for tasks.
+- Added a clean list of daily web development and Git tasks.
+- Used simple and clean CSS classes.
